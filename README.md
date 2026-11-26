@@ -9,7 +9,7 @@ This project was developed as a web design course assignment. It aims to create 
 
 ## Demo
 
-Visit the website here: [Movie Ticket Booking Website](https://github.com/thanhxuan1202/movie_ticket_booking_web.git/html/home.html)
+Visit the website here: [Movie Ticket Booking Website](https://thou05.github.io/movie-ticket-booking-web/html/home.html)
 
 ## Features
 
@@ -51,7 +51,7 @@ Visit the website here: [Movie Ticket Booking Website](https://github.com/thanhx
 
 ## Usage
 
-1. Navigate to the [home page](https://github.com/thanhxuan1202/movie_ticket_booking_web.git/html/home.html).
+1. Navigate to the [home page](https://thou05.github.io/movie-ticket-booking-web/html/home.html).
 2. Explore current movies, view detailed movie information, or book a ticket.
 3. Check out promotions and contact support if needed.
 4. Create or access your account to view booking history and manage your profile.
